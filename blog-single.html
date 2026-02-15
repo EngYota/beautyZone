@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<title>Beauty Zone</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+	<link rel="stylesheet" href="css/bootstrap.min.css" />
+	<link rel="stylesheet" href="css/font-awesome.min.css" />
+	<link href="css/owl.carousel.min.css" rel="stylesheet" />
+	<link href="css/animate.min.css" rel="stylesheet" />
+	<link href="css/owl.theme.default.min.css" rel="stylesheet" />
+	<link rel="stylesheet" href="css/style.css" />
+<!--    <link rel="stylesheet" href="css/bootstrap-rtl.min.css"/>-->
+</head>
+<body>
+ <div class="header-top">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-6 col-md-6 col-xs-12">
+				<div class="header-top-left">
+					<p>Welcome to Beauty Zone</p>
+					<p><a href="#!">English</a>|
+                        <a href="#!">Arabic</a></p>
+				</div>
+			</div>
+			<div class="col-lg-2 hidden-md"></div>
+			<div class="col-lg-4 col-md-6 col-xs-12">
+				<div class="header-top-right text-right">
+					<p><a href="#!">My Account</a></p>
+					<p>
+						
+                        <a href="#!" data-toggle="modal" data-target="#login">Sign In</a>|
+                        <a href="#!" data-toggle="modal" data-target="#register">Register</a></p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="header-top-mobile">
+	<div class="container">
+		<div class="row">
+			<div class="col">
+				<div class="header-top-left">
+					<p>Hotline: 0123 456 789</p>
+				</div>
+			</div>
+			<div class="col">
+				<div class="header-top-right">
+					<p>
+						<a href="register.html">Register</a>|<a href="Login.html">Login</a></p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="header-bottom">
+	<div class="container">
+		<div class="row menu-center">
+			<div class="col-lg-2 col-md-2">
+				<div class="header-logo">
+					<a href="/"><img src="image/1.png" alt="Jadusona"></a>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-3 order-2 order-lg-3 hidden-md">
+				<div class="header-shop-links">
+					<div class="header-search">
+						<button class="search-toggle">
+							<img src="image/search.png" alt="search-icon">
+							<img class="toggle-close" src="image/close.png" alt="search-icon">
+						</button>
+						<div class="header-search-wrap">
+							<form action="/search" method="get" class="input-group search-bar" role="search">
+								<input type="search" name="q" value="" placeholder="Type and hit enter">
+								<button type="submit"><img src="image/search.png" alt="search-icon"></button>
+							</form>
+						</div>
+					</div>
+
+					<div class="header-wishlist">
+						<a href="/">
+							<img src="image/wishlist.png" alt="wishlist-icon"></a>
+					</div>
+					<div class="header-mini-cart">
+						<a class="mini_cart_icon" href="/cart">
+							<img src="image/cart.png" alt="cart-icon">
+							<span class="bigcounter">0</span> (<span class="shopping-cart__total"><span class="money" data-currency-usd="$0.00" data-currency="USD">$0.00</span></span>)
+						</a>
+						<div class="shopping-cart-content cart_dropdown">
+							<div class="shp_cart">
+								<ul class="list-unstyled">
+									<li class="single-shopping-cart mb-20">
+										<div class="shopping-cart-img">
+											<a href=""><img alt="Boy Clothes Outfits" src="image/products/1.jpg"></a>
+										</div>
+										<div class="shopping-cart-title">
+											<h3><a href="">Boy Clothes Outfits - lg / yellow / Wood</a></h3>
+											<span><span class="money" data-currency-usd="$500.00" data-currency="USD">$500.00</span></span>
+											<a class="remove_btn" href="" onclick="">x</a>
+										</div>
+									</li>
+									<li class="single-shopping-cart mb-20">
+										<div class="shopping-cart-img">
+											<a href=""><img alt="Baby Towels" src="image/products/2.jpg"></a>
+										</div>
+										<div class="shopping-cart-title">
+											<h3><a href="">Baby Towels - md / orange / Fiber</a></h3>
+											<span><span class="money" data-currency-usd="$675.00" data-currency="USD">$675.00</span></span>
+											<a class="remove_btn" href="" onclick="">x</a>
+										</div>
+									</li>
+								</ul>
+								<div class="shopping-cart-total d-flex justify-content-between">
+									<div class="subtotal">
+										<h4>Subtotal:</h4>
+									</div>
+									<div class="cart_total">
+										<h4 style="color: #ff708a" class="shopping-cart__total"><span class="money" data-currency-usd="$2,030.00" data-currency="USD">$2,030.00</span></h4>
+									</div>
+								</div>
+								<div class="shopping-cart-btn mt-35 text-center">
+									<a class="btn-style" href="/cart">View Cart</a>
+									<a class="btn-style" href="/checkout">Checkout</a>
+								</div>
+							</div>
+							<div class="cart_empty_title" style="display: block;">
+								<h5>Your cart is currently empty.</h5>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-7 col-md-9 order-3 order-lg-2">
+				<div class="main_menu">
+				<nav class="navbar navbar-expand-lg">
+					<a class="navbar-brand" href="#"></a>
+					<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarNavDropdown">
+						<ul class="navbar-nav">
+							<li class="nav-item active">
+								<a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+									Shop
+								</a>
+								<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+									<a class="dropdown-item" href="products.html">Products</a>
+									<a class="dropdown-item" href="Product-detail.html">single-product</a>
+								</div>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+									Pages
+								</a>
+								<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+									<a class="dropdown-item" href="empty-page.html">Cart</a>
+									<a class="dropdown-item" href="checkout-page.html">Checkout</a>
+									<a class="dropdown-item" href="empty-wishlist.html">Wishlist</a>
+								</div>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+									Blog
+								</a>
+								<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+									<a class="dropdown-item" href="blog.html">Blog</a>
+									<a class="dropdown-item" href="blog-single.html">Blog-single</a>
+								</div>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="contact.html">Contact</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="about.html">About</a>
+							</li>
+						</ul>
+					</div>
+				</nav>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+ <div class="header-bottom-mobile">
+	<div class="main_menu">
+		<nav class="navbar navbar-expand-lg navbar-light main_box">
+			<div class="container">
+				<a class="navbar-brand logo_h" href="index.html">
+					<img src="image/logo.png" alt="" class="img-responsive"></a>
+				<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="fa fa-align-justify"></span>
+				</button>
+				<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
+					<ul class="nav navbar-nav menu_nav ml-auto">
+						<li class="nav-item active">
+							<a class="nav-link" href="index.html">Home-Page</a></li>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								Shop
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+								<a class="dropdown-item" href="products.html">Products</a>
+								<a class="dropdown-item" href="Product-detail.html">single-product</a>
+							</div>
+						</li>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								Pages
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+								<a class="dropdown-item" href="empty-page.html">Cart</a>
+								<a class="dropdown-item" href="checkout-page.html">Checkout</a>
+								<a class="dropdown-item" href="empty-wishlist.html">Wishlist</a>
+							</div>
+						</li>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								Blog
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+								<a class="dropdown-item" href="blog.html">Blog</a>
+								<a class="dropdown-item" href="blog-single.html">Blog-single</a>
+							</div>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="contact.html">Contact</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="about.html">About</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</div>
+</div> 
+    <div class="page-banner-section">
+		<div class="container">
+			<div class="row">
+				<div class="page-banner-content col">
+					<h1 style="color: #1a161e">Blog-single</h1>
+					<ul class="page-breadcrumb list-unstyled">
+						<li><a href="index.html" title="Back to the home page">Home</a></li>
+						<li><span>Blog-single</span></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="blog-single blog-section">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 col-md-12">
+					<div class="blog-item">
+						<div class="image-wrap">
+							<h4 class="date">
+								Aug <span>03</span>
+							</h4>
+							<a class="image" href="">
+								<img alt="" src="image/blog/4.jpg" class="img-responsive"></a>
+						</div>
+						<div class="content">
+							<h4 class="title"><a href="">Lorem Ipsum Dolor Sit Amet</a></h4>
+							<ul class="meta list-unstyled">
+								<li><a class="remove_href"><img src="image/blog-author-1_small.jpg" alt="">Smith</a></li>
+								<li class="last"><a href="">0 comments</a></li>
+							</ul>
+							<div class="desc">
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.&nbsp;</p>
+								<blockquote>Es un hecho establecido hace demasiado tiempo que un lector se distraerá con el contenido del texto de un sitio mientras que mira su diseño.</blockquote>
+								<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?</p>
+							</div>
+							<div class="blog-footer row mt-45">
+								<div class="post-tags col-lg-6 col-md-8 mv-15">
+									<h4>Tags:</h4>
+									<ul class="tag list-unstyled">
+										<li><a href="">Baby</a></li>
+										<li><a href="">Bonnets</a></li>
+										<li><a href="">Booties</a></li>
+										<li><a href="">Caps</a></li>
+										<li><a href="">Clothes</a></li>
+									</ul>
+								</div>
+								<div class="post-share col-lg-6 col-md-4 mv-15">
+									<h4>Share:</h4>
+									<div class="share-social">
+										<ul class="share list-unstyled">
+											<li><a class="facebook" href=""><i class="fa fa-facebook"></i></a></li>
+											<li><a class="twitter" href=""><i class="fa fa-twitter"></i></a>
+											</li>
+											<li><a class="googleplus" href=""><i class="fa fa-google-plus"></i></a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+							<div class="comment-sec">
+								<h3>4 Comments</h3>
+								<ul class="list-unstyled">
+									<li>
+										<div class="comment">
+											<div class="comment-avatar">
+												<img src="image/review-1.png" alt=""> </div>
+											<div class="comment-detail">
+												<h3>Ali TUFAN</h3>
+												<div class="date-comment"><a href="#" title=""><i class="fa fa-calendar-o"></i>Jan 16, 2016 07:48 am</a></div>
+												<p>Far much that one rank beheld bluebird after outside ignobly allegedly more when oh arrogantly vehement tantaneously eel valiantly petted this along across highhandedly much. </p>
+												<a href="#" title=""><i class="fa fa-reply"></i>Reply</a>
+											</div>
+										</div>
+										<ul class="comment-child list-unstyled">
+											<li>
+												<div class="comment">
+													<div class="comment-avatar"> 
+														<img src="image/review-2.png" alt=""> </div>
+													<div class="comment-detail">
+														<h3>Rachel LOIS</h3>
+														<div class="date-comment"><a href="#" title=""><i class="fa fa-calendar-o"></i>Jan 16, 2016 07:48 am</a></div>
+														<p>Far much that one rank beheld bluebird after outside ignobly allegedly more when oh arrogantly vehement tantaneously eel valiantly petted this along across highhandedly much. </p>
+														<a href="#" title=""><i class="fa fa-reply"></i>Reply</a>
+													</div>
+												</div>
+											</li>
+										</ul>
+									</li>
+									<li>
+										<div class="comment">
+											<div class="comment-avatar"> 
+												<img src="image/review-3.png" alt=""> </div>
+											<div class="comment-detail">
+												<h3>Kate ROSELINE</h3>
+												<div class="date-comment"><a href="#" title=""><i class="fa fa-calendar-o"></i>Jan 16, 2016 07:48 am</a></div>
+												<p>Far much that one rank beheld bluebird after outside ignobly allegedly more when oh arrogantly vehement tantaneously eel valiantly petted this along across highhandedly much. </p>
+												<a href="#" title=""><i class="fa fa-reply"></i>Reply</a>
+											</div>
+										</div>
+									</li>
+								</ul>
+								<div class="clearfix"></div>
+							</div>
+							<div class="commentform-sec">
+								<h3>Leave a Reply</h3>
+								<form>
+									<div class="row">
+										<div class="col-lg-12">
+											<div class="form-group">
+												<label>Full Name</label>
+												<input type="text" class="form-control" placeholder="Name" />
+											</div>
+											<div class="form-group">
+												<label>Email</label>
+												<input type="email" class="form-control" placeholder="Email" />
+											</div>
+											<div class="form-group">
+												<label>Message</label>
+												<textarea placeholder="Message" class="form-control" rows="4"></textarea>
+											</div>
+										</div>
+										<div class="col-lg-12">
+											<button type="submit" class="form-control send">Post Comment</button>
+										</div>
+									</div>
+								</form>
+							</div>
+							<div class="clearfix"></div>
+						</div>
+					</div>
+
+				</div>
+				<div class="col-lg-3 col-md-3 hidden-md">
+					<div class="left_sidebar">
+						<aside class="left_widgets cat_widgets">
+							<div class="title">
+								<h3>Browse Categories</h3>
+							</div>
+							<div class="widgets_inner">
+								<ul class="list list-unstyled">
+									<li><a href="#"><i class=""></i>Body oil</a></li>
+									<li><a href="#">Cosmatic</a></li>
+									<li><a href="#">Foundation</a></li>
+									<li><a href="#">Lipstick</a></li>
+									<li><a href="#">Organiic</a></li>
+									<li><a href="#">Skin solutions</a></li>
+									<li><a href="#">Body Butter</a></li>
+									<li><a href="#">UnCategorized</a></li>
+								</ul>
+							</div>
+							<div class="clearfix"></div>
+						</aside>
+						<aside class="left_widgets cat_widgets">
+							<div class="title">
+								<h3>ARCHIVE</h3>
+							</div>
+							<div class="widgets_inner archive">
+								<ul class="list list-unstyled">
+									<li><a href="#"><i class=""></i>
+										Unpacked Reserved Sir Offering</a></li>
+									<li><a href="#">Lorem Ipsum Dolor Sit Amet</a></li>
+									<li><a href="#">There Are alot Of Passages</a></li>
+									<li><a href="#">New Collection All New Style</a></li>
+									<li><a href="#">New Trens For Baby Fashion</a></li>
+									<li><a href="#">Lorem Ipsum Dolor Sit Amet</a></li>
+									<li><a href="#">There Are alot Of Passages</a></li>
+								</ul>
+							</div>
+							<div class="clearfix"></div>
+						</aside>
+						<aside class="left_widgets cat_widgets last">
+							<div class="title">
+								<h3>Recently Viewed</h3>
+							</div>
+							<div class="widgets_inner">
+								<ul class="list list-unstyled">
+									<li>
+										<div class="media">
+											<div class="d-flex">
+												<img src="image/blog/1.jpg" alt="">
+											</div>
+											<div class="media-body">
+												<a href="#">
+													<h3>Unpacked Reserved Sir Offering Bed</h3>
+												</a>
+												<h4>Aug 30</h4>
+											</div>
+										</div>
+									</li>
+									<li>
+										<div class="media">
+											<div class="d-flex">
+												<img src="image/blog/2.jpg" alt="">
+											</div>
+											<div class="media-body">
+												<a href="#">
+													<h3>Unpacked Reserved Sir Offering Bed</h3>
+												</a>
+												<h4>Aug 24</h4>
+											</div>
+										</div>
+									</li>
+									<li>
+										<div class="media">
+											<div class="d-flex">
+												<img src="image/blog/3.jpg" alt="">
+											</div>
+											<div class="media-body">
+												<a href="#">
+													<h3>Unpacked Reserved Sir Offering Bed</h3>
+												</a>
+												<h4>Aug 20</h4>
+											</div>
+										</div>
+									</li>
+									<li>
+										<div class="media">
+											<div class="d-flex">
+												<img src="image/blog/4.jpg" alt="">
+											</div>
+											<div class="media-body">
+												<a href="#">
+													<h3>Unpacked Reserved Sir Offering Bed</h3>
+												</a>
+												<h4>Aug 15</h4>
+											</div>
+										</div>
+									</li>
+									<li>
+										<div class="media">
+											<div class="d-flex">
+												<img src="image/blog/5.jpg" alt="">
+											</div>
+											<div class="media-body">
+												<a href="#">
+													<h3>Unpacked Reserved Sir Offering Bed</h3>
+												</a>
+												<h4>Aug 10</h4>
+											</div>
+										</div>
+									</li>
+									<li>
+										<div class="media">
+											<div class="d-flex">
+												<img src="image/blog/6.jpg" alt="">
+											</div>
+											<div class="media-body">
+												<a href="#">
+													<h3>Unpacked Reserved Sir Offering Bed</h3>
+												</a>
+												<h4>Aug 10</h4>
+											</div>
+										</div>
+									</li>
+								</ul>
+							</div>
+							<div class="clearfix"></div>
+						</aside>
+						<div class="ads-block">
+							<div class="ads-image">
+								<img src="image/ads_block.jpg" alt="" class="img-responsive"/>
+							</div>
+							<div class="clearfix"></div>
+						</div>
+						<aside class="left_widgets cat_widgets ">
+							<div class="title">
+								<h3>Our Photos</h3>
+							</div>
+							<div class="widgets_inner our-photo">
+								<ul class="list-unstyled">
+									<li><img src="image/blog/1.jpg"/></li>
+									<li><img src="image/blog/2.jpg"/></li>
+									<li><img src="image/blog/3.jpg"/></li>
+									<li><img src="image/blog/4.jpg"/></li>
+									<li><img src="image/blog/5.jpg"/></li>
+									<li><img src="image/blog/6.jpg"/></li>
+								</ul>
+							</div>
+							<div class="clearfix"></div>
+						</aside>
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+
+
+	</div>
+	 <div class="footer-section ">
+	<div class="container">
+		<div class="row">
+			<div class="footer-item col-lg-3 col-md-6 col-xs-12">
+				<h4 class="title">CONTACT US</h4>
+				<p>You address will be here Lorem<br>Ipsum text</p>
+				<p>01234 567 890<br>01234 567 890</p>
+				<p>info@example1.com<br>info@example2.com</p>
+			</div>
+			<div class="clearfix"></div>
+			<div class="footer-item item col-lg-3 col-md-6 col-xs-6">
+				<h4 class="title">PRODUCTS</h4>
+				<ul class="list-unstyled">
+					<li><a href="/">New Arrivals</a></li>
+					<li><a href="/">Best Seller</a></li>
+					<li><a href="/">Trendy Items</a></li>
+					<li><a href="/">Best Deals</a></li>
+					<li><a href="/">On Sale Products</a></li>
+					<li><a href="/">Featured Products</a></li>
+				</ul>
+			</div>
+			<div class="clearfix"></div>
+			<div class="footer-item item col-lg-3 col-md-6 col-xs-6">
+				<h4 class="title">INFORMATION</h4>
+				<ul class="list-unstyled">
+					<li><a href="/">About Us</a></li>
+					<li><a href="#">Terms &amp; Conditions</a></li>
+					<li><a href="#">Payment Method</a></li>
+					<li><a href="#">Product Warranty</a></li>
+					<li><a href="#">Return Process</a></li>
+					<li><a href="#">Payment Security</a></li>
+				</ul>
+			</div>
+			<div class="footer-item col-lg-3 col-md-6 col-xs-12">
+				<h4 class="title">NEWSLETTER</h4>
+				<p>Subscribe our newsletter and get all update of our product</p>
+				<form>
+					<input type="email" value="" placeholder="email@example.com" required="">
+					<button type="submit"><i class="fa fa-paper-plane-o"></i></button>
+				</form>
+				<h5>FOLLOW US</h5>
+				<p class="footer-social">
+					<a href="#"><i class="fa fa-facebook"></i></a> 
+					<a href="#"><i class="fa fa-twitter"></i></a> 
+					<a href=""><i class="fa fa-google-plus"></i></a>
+				</p>
+			</div>
+		</div>
+		
+	</div>
+</div>
+<div class="copyright-section">
+  <div class="container">
+    <div class="row">
+      <div class="col text-center">
+        <p class="footer-copyright">Copyright © All rights reserved</p>
+      </div>
+    </div>
+  </div>
+</div>
+	<script src="js/jquery-2.2.0.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.1/TweenMax.min.js"></script>
+
+	<script src="js/custom.js"></script>
+</body>
+
+</html>
